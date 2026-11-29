@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "QurylysCalc",
+    "slug": "qurylyscalc",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "scheme": "qurylyscalc",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0B1F3A"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "kz.qurylys.calc"
+    },
+    "android": {
+      "package": "kz.qurylys.calc",
+      "adaptiveIcon": {
+        "backgroundColor": "#0B1F3A",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "name": "QurylysCalc"
+    },
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
